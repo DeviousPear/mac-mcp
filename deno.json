@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "dev": "deno run --watch main.ts",
+    "view": "npx @modelcontextprotocol/inspector  deno run --allow-all main.ts"
+  },
+  "imports": {
+    "@libs/xml": "jsr:@libs/xml",
+    "@modelcontextprotocol/sdk": "npm:@modelcontextprotocol/sdk",
+    "zod": "npm:zod@^4.1.1"
+  }
+}
